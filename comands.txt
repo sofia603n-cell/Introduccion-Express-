@@ -1,1 +1,6 @@
-node app.js           -- para abrir
+node app.js             -- para abrir
+npm run dev             -- para abrir
+
+
+node --watch app.js   -- para que vea los cambios 
+
