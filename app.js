@@ -12,6 +12,33 @@ app.get("/", (_, res) => {
 
 app.listen(port, () => {
     console.log(`Servidor en funcionamiento en el puerto: ${port}`);
-});
+});      
 
 
+app.get("/ruta1", (req, res) => {
+    res.send(`<h1>Pagina Web</h1>
+        <h2> Hola mundo </h2>`);});
+
+app.get("/ruta2", (req, res) => {
+    res.json({
+        nombre: "Aprendicex",
+        ficha: 3407182,
+        institucion: "SENA"
+    });});
+
+
+
+app.get("/ruta3", (req, res) => {
+    res.json({"DatosPersonales": {
+        nombre: "Nicol Sofia",
+        Apellido: "Dcucuara Nocua",
+        identificacion: "10311301XXX",
+        edad: 17
+    },
+
+    "InformacionPrograma": {
+        "programa": "Tecnologo ADSO",
+        "ficha": 3407182,
+        "Sede": "SENA"
+    }
+});});
